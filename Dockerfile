@@ -1,5 +1,5 @@
 # Omega AI-Holding — basisimage voor alle containers (1Panel / Docker Compose)
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 WORKDIR /app
 
