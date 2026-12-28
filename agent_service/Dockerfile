@@ -1,5 +1,5 @@
 # Python ≥3.11 vereist door browser-use. Playwright chromium + systeem-deps.
-FROM python:3.12-slim-bookworm
+FROM python:3.15-slim-bookworm
 
 WORKDIR /app
 
